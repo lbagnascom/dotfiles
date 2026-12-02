@@ -34,6 +34,7 @@
     enable = true;
     interactiveShellInit = ''
       set fish_greeting # Disable greeting
+      devenv hook fish -- --no-reload --no-tui | source
     '';
     shellAliases = {
       start-docker = "sudo systemctl start docker.socket && sudo systemctl start docker && systemctl --user start docker";
