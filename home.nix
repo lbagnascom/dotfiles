@@ -110,7 +110,7 @@
     unzip
     anki-bin
     zathura
-    devenv
+    pkgs2611.devenv
     android-studio
     chromium
     file-roller
