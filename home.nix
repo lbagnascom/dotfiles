@@ -10,7 +10,7 @@
 
   home.username = "lauti";
   home.homeDirectory = "/home/lauti";
-  home.stateVersion = "26.05";
+  home.stateVersion = "26.11";
 
   programs.bash.enable = true;
   programs.foot = {
@@ -111,7 +111,7 @@
     unzip
     anki-bin
     zathura
-    pkgs2611.devenv
+    devenv
     android-studio
     chromium
     file-roller
