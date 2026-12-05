@@ -42,6 +42,22 @@
 
   programs.firefox.enable = true;
 
+  ### ZOTERO
+  assertions = [
+    {
+      assertion = pkgs.zotero.version == "10.0.9";
+      message = ''
+        Zotero version changed!
+        Check whether Zotero 11 has been released and remove
+        the permittedInsecurePackages exception if appropriate.
+      '';
+    }
+  ];
+  nixpkgs.config.permittedInsecurePackages = [
+    "firefox-esr-140-bin-unwrapped-140.17.0esr"
+  ];
+  ### ZOTERO
+
   environment.systemPackages = with pkgs; [
     vim
     wget
