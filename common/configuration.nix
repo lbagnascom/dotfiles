@@ -45,7 +45,7 @@
   ### ZOTERO
   assertions = [
     {
-      assertion = pkgs.zotero.version == "10.0.9";
+      assertion = pkgs.zotero.version == "10.0.10";
       message = ''
         Zotero version changed!
         Check whether Zotero 11 has been released and remove
