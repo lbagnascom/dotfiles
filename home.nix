@@ -153,6 +153,8 @@
     # Languages
     nil
     nixd
+
+    prismlauncher
   ];
 
 }
