@@ -11,6 +11,8 @@
     WLR_RENDER_NO_EXPLICIT_SYNC = 1;
   };
 
+  services.fwupd.enable = true;
+
   boot.initrd.luks.devices."luks-557b969c-c75d-40b9-826b-f115902bed73".device = "/dev/disk/by-uuid/557b969c-c75d-40b9-826b-f115902bed73";
 
   boot.initrd.luks.devices."luks-557b969c-c75d-40b9-826b-f115902bed73".allowDiscards = true;
