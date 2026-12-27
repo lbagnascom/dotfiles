@@ -3,6 +3,11 @@
 {
   networking.hostName = "b360m";
 
+  environment.variables = {
+    SWAY_UNSUPPORTED_GPU = "true";
+  };
+
+  # GPU drivers and settings
   services.xserver.videoDrivers = [ "nvidia" ];
 
   hardware.graphics.enable = true;
