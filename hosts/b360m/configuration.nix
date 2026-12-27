@@ -1,4 +1,4 @@
-{ config, pkgs, ... }:
+{ config, pkgs, lib, ... }:
 
 {
   networking.hostName = "b360m";
@@ -17,6 +17,13 @@
     branch = "legacy_580";
     open = false;
     modesetting.enable = true;
+  };
+
+  # Secure boot
+  boot.loader.systemd-boot.enable = lib.mkForce false;
+  boot.lanzaboote = {
+    enable = true;
+    pkiBundle = "/var/lib/sbctl";
   };
 
   services.printing = {
