@@ -18,6 +18,11 @@
       url = "github:NixOS/nixos-hardware";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    lanzaboote = {
+      url = "github:nix-community/lanzaboote/v1.2.0";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
@@ -26,6 +31,7 @@
       nixpkgs,
       home-manager,
       stylix,
+      lanzaboote,
       ...
     }:
     let
@@ -47,6 +53,7 @@
               home-manager.users.lauti = import ./home.nix;
               home-manager.backupFileExtension = "backup";
             }
+            lanzaboote.nixosModules.lanzaboote
           ];
         };
 
