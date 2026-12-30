@@ -135,9 +135,6 @@
     # Launcher
     rofi
 
-    # DE
-    waybar
-
     # Screenshots & Clipboard
     grim
     slurp
